@@ -1,0 +1,44 @@
+BITÁCORA DE CONTINUIDAD Y DIAGNÓSTICO - CLASE 43
+
+Nombre: Enilson Contreras Prieto 
+Fecha: 17/06/2026
+Entorno: GitHub Codespaces
+
+1. ¿Qué es continuidad operativa?
+Respuesta: Es la capacidad de mantener una aplicación funcionando o recuperarla rápidamente ante una falla.
+
+2. ¿Qué es PM2?
+Respuesta: Es una herramienta que administra procesos de aplicaciones Node.js, permitiendo iniciarlas, detenerlas, reiniciarlas y revisar sus registros.
+
+3. ¿Qué comando usé para iniciar la aplicación con PM2?
+Respuesta: npx pm2 start server.js --name app-semana9
+
+4. ¿Qué comando usé para listar procesos?
+Respuesta: npx pm2 list
+
+5. ¿Qué comando usé para detener la aplicación?
+Respuesta: npx pm2 stop app-semana9
+
+6. ¿Qué comando usé para reiniciar la aplicación?
+Respuesta: npx pm2 restart app-semana9
+
+7. ¿Qué comando usé para revisar logs?
+Respuesta: npx pm2 logs app-semana9 --lines 20
+
+8. ¿Qué error simulé?
+Respuesta: La ausencia de la variable TELEGRAM_BOT_TOKEN cuando REQUIRE_TELEGRAM estaba configurado en true.
+
+9. ¿Qué mensaje apareció en logs?
+Respuesta: Que faltaba TELEGRAM_BOT_TOKEN y que debía revisarse el archivo .env.
+
+10. ¿Cuál fue la causa probable del error?
+Respuesta: La variable TELEGRAM_BOT_TOKEN estaba ausente o comentada en el archivo .env.
+
+11. ¿Cómo corregí el error?
+Respuesta: Restauré la variable TELEGRAM_BOT_TOKEN en .env y reinicié la aplicación con PM2.
+
+12. ¿Qué rutas verifiqué después de corregir?
+Respuesta: /estado, /diagnostico y /fallo-controlado.
+
+13. ¿Qué debo evitar al tomar capturas de logs?
+Respuesta: Mostrar tokens, credenciales, datos personales o cualquier información sensible.
