@@ -1,0 +1,48 @@
+BITÁCORA DE DESPLIEGUE - CLASE 41
+
+Nombre: Enilson Contreras Prieto
+Fecha: 17/06/2026
+Entorno usado: GitHub Codespaces
+
+1. ¿Qué significa desplegar o levantar una aplicación?
+Respuesta: significa ponerla en funcionamiento para que pueda ejecutarse y ser utilizada por los 
+usuarios
+
+2. ¿Qué diferencia hay entre código escrito y aplicación ejecutándose?
+Respuesta: El código escrito es el conjunto de instrucciones almacenadas en los archivos del 
+proyecto, mientras que una aplicación ejecutándose es ese código funcionando en tiempo real mediante un servidor, permitiendo atender peticiones y mostrar resultados.
+
+3. ¿Qué variable de entorno se usó para definir el puerto?
+Respuesta: La variable de entorno utilizada fue PORT, definida en el archivo .env.
+
+4. ¿Qué puerto se usó?
+Respuesta: Se utilizó el puerto 3000.
+
+5. ¿Qué rutas fueron verificadas?
+Respuesta: /
+/saludo
+/estado
+/api/info
+Además, se probó una ruta inexistente (/ruta-inexistente)
+
+6. ¿Qué respuesta entregó la ruta /estado?
+Respuesta: La ruta /estado devolvió un objeto en formato JSON con información sobre 
+el estado de la aplicación
+
+7. ¿Qué ocurrió al consultar una ruta inexistente?
+Respuesta: El servidor respondió con un código de estado 404 y un mensaje indicando que la ruta no 
+fue encontrada
+
+8. ¿Por qué el archivo .env no debe subirse a GitHub?
+Respuesta: Porque puede contener información sensible, como variables de configuración, puertos, 
+claves o credenciales
+
+9. ¿Qué aprendí sobre disponibilidad de una aplicación?
+Respuesta: Aprendí que una aplicación solo está disponible para los usuarios cuando el servidor 
+está correctamente iniciado, configurado y escuchando en el puerto correspondiente. También es 
+importante verificar que las rutas funcionen adecuadamente.
+
+10. ¿Qué debo revisar antes de decir que una aplicación funciona?
+Respuesta: Debo comprobar que el servidor inicie sin errores, que las variables de entorno 
+estén configuradas correctamente, que el puerto esté disponible, que las rutas respondan como 
+se espera.
