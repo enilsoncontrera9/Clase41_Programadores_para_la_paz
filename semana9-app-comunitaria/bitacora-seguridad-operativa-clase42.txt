@@ -1,0 +1,40 @@
+BITÁCORA DE SEGURIDAD OPERATIVA - CLASE 42
+
+Nombre: Enilson Contreras Prieto
+Fecha: 17/06/2026
+
+1. ¿Qué significa seguridad operativa aplicada?
+Respuesta: Aplicar medidas para proteger una aplicación y evitar la exposición de información sensible.
+
+2. ¿Qué es el principio de mínimo privilegio?
+Respuesta: Dar solo los permisos necesarios para realizar una tarea.
+
+3. ¿Qué significa exposición mínima?
+Respuesta: Mostrar únicamente la información indispensable y ocultar datos sensibles.
+
+4. ¿Para qué sirve .gitignore?
+Respuesta: Para evitar que ciertos archivos o carpetas se suban al repositorio.
+
+5. ¿Por qué .env no debe subirse a GitHub?
+Respuesta: Porque puede contener credenciales, claves o configuraciones privadas.
+
+6. ¿Qué datos podrían ser sensibles en este proyecto?
+Respuesta: Tokens, variables de entorno y credenciales.
+
+7. ¿Qué archivos no deberían subirse al repositorio?
+Respuesta: .env y node_modules/.
+
+8. ¿Qué rutas deberían mantenerse públicas?
+Respuesta: /, /saludo y /api/info.
+
+9. ¿Qué rutas deberían limitar información?
+Respuesta: /estado y /diagnostico, evitando mostrar datos sensibles.
+
+10. ¿Qué cambio se hizo en /estado?
+Respuesta: Se redujo la información mostrada para indicar solo que la aplicación está activa.
+
+11. ¿Qué muestra /diagnostico y qué no debe mostrar?
+Respuesta: Indica si hay un token configurado, pero nunca muestra su valor.
+
+12. ¿Qué aprendí sobre proteger credenciales?
+Respuesta: Que deben guardarse en .env, no subirse a GitHub ni mostrarse públicamente.

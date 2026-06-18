@@ -1,0 +1,24 @@
+CHECKLIST DE SEGURIDAD MÍNIMA - CLASE 42
+
+Nombre: Enilson Contreras Prieto
+Fecha: 17/06/2026
+Entorno: GitHub Codespaces
+
+[X] Comprendí el principio de mínimo privilegio.
+[X] Comprendí el concepto de exposición mínima.
+[X] Revisé el archivo .gitignore.
+[X] Confirmé que .env está en .gitignore.
+[X] Agregué *.env a .gitignore.
+[X] Confirmé que node_modules/ está en .gitignore.
+[X] Verifiqué que .env no aparece en git status.
+[X] Verifiqué .env con git check-ignore.
+[X] No escribí tokens reales en server.js.
+[X] No imprimí tokens en consola.
+[X] No mostré credenciales en rutas públicas.
+[X] Reduje la información visible en /estado.
+[X] Creé o revisé la ruta /diagnostico.
+[X] Verifiqué que /diagnostico no muestra tokens.
+[X] No usé datos personales reales.
+[X] No tomé capturas con secretos visibles.
+[X] Comprendí qué archivos no deben subirse.
+[X] Comprendí qué rutas deben ser públicas y cuáles deben limitarse. 
