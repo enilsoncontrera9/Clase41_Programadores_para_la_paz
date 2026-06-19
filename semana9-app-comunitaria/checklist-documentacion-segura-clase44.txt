@@ -1,0 +1,32 @@
+CHECKLIST DE DOCUMENTACIÓN SEGURA - CLASE 44
+
+Nombre: Enilson Contreras Prieto
+Fecha: 18/06/2026
+
+[x] Comprendí qué es un procedimiento técnico.
+[x] Comprendí por qué documentar evita dependencia.
+[x] Comprendí qué es un servidor.
+[x] Comprendí qué es hosting compartido.
+[x] Comprendí qué es cPanel.
+[x] Comprendí qué es un VPS.
+[x] Comprendí qué es un servidor dedicado.
+[x] Comprendí qué es la nube.
+[x] Comprendí que Codespaces es un entorno de práctica.
+[x] Creé `PROCEDIMIENTO-DESPLIEGUE-CLASE44.md`.
+[x] Documenté requisitos del entorno.
+[x] Documenté variables sin secretos reales.
+[x] Documenté comandos de instalación.
+[x] Documenté ejecución con `npm start`.
+[x] Documenté operación con PM2.
+[x] Documenté rutas de verificación.
+[x] Actualicé `.gitignore`.
+[x] Creé `uploads/.gitkeep`.
+[x] Creé `logs/.gitkeep`.
+[x] Creé `tmp/.gitkeep`.
+[x] Verifiqué que los archivos en `uploads` no se suben.
+[x] Verifiqué que los logs locales no se suben.
+[x] Verifiqué que los archivos temporales no se suben.
+[x] Usé IA sin compartir tokens ni credenciales.
+[x] Verifiqué la respuesta de la IA.
+[x] Revisé `git status` antes del commit.
+[x] Hice el commit con un mensaje claro.

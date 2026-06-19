@@ -1,0 +1,46 @@
+BITÁCORA DE DOCUMENTACIÓN E IA - CLASE 44
+
+Nombre: Enilson Contreras Prieto 
+Fecha: 18/06/2026
+Entorno: GitHub Codespaces
+
+1. ¿Qué es un procedimiento técnico?
+Respuesta: Es un documento que explica paso a paso cómo instalar, configurar y ejecutar un 
+proyecto.
+
+2. ¿Por qué documentar evita depender de una sola persona?
+Respuesta: Porque cualquier integrante puede seguir las instrucciones y continuar el trabajo.
+
+3. ¿Qué diferencia hay entre Codespaces, hosting compartido, VPS y nube?
+Respuesta: Codespaces es un entorno de desarrollo; el hosting compartido comparte recursos con 
+otros usuarios; un VPS ofrece recursos virtuales dedicados; y la nube permite usar infraestructura
+escalable por Internet.
+
+4. ¿Qué es cPanel?
+Respuesta: Es un panel de control que facilita la administración de un servicio de hosting.
+
+5. ¿Qué archivos no deben subirse al repositorio?
+Respuesta: .env, *.env, node_modules/, archivos de uploads/, logs/ y tmp/.
+
+6. ¿Qué función cumple .gitignore?
+Respuesta: Indicar a Git qué archivos o carpetas no deben incluirse en el repositorio.
+
+7. ¿Qué función cumple .gitkeep?
+Respuesta: Permitir que Git conserve carpetas vacías dentro del proyecto.
+
+8. ¿Qué carpeta se preparó para archivos subidos?
+Respuesta: La carpeta uploads/.
+
+9. ¿Por qué los archivos dentro de uploads no deben subirse automáticamente?
+Respuesta: Porque pueden contener información temporal o sensible que no debe publicarse.
+
+10. ¿Qué consulta segura hice a IA?
+Respuesta: Pedí ayuda para mejorar la redacción del procedimiento técnico sin compartir secretos 
+ni credenciales.
+
+11. ¿Qué información evité compartir con IA?
+Respuesta: Tokens, credenciales, contenido del archivo .env y datos personales.
+
+12. ¿Qué parte del procedimiento verifiqué manualmente?
+Respuesta: La configuración de .gitignore, los comandos principales y que los archivos sensibles 
+no se subieran al repositorio.
