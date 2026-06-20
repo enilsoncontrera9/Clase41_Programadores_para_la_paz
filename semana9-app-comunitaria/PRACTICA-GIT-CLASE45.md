@@ -37,3 +37,7 @@ Ocurre cuando dos ramas modifican la misma parte de un archivo y Git necesita qu
 ## Nota temporal
 
 Esta nota todavía no está lista para commit.
+
+## Mensaje de cierre
+
+Mensaje original de cierre de la Semana 9.
