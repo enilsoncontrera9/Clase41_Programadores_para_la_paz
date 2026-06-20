@@ -33,3 +33,7 @@ Es una fusión que crea un commit adicional para dejar constancia de que una ram
 ### Conflicto
 
 Ocurre cuando dos ramas modifican la misma parte de un archivo y Git necesita que el usuario decida cómo combinar esos cambios.
+
+## Nota temporal
+
+Esta nota todavía no está lista para commit.
